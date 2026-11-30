@@ -2,30 +2,9 @@
 
 Research, data collection, modeling, and event-driven backtesting tools for
 Kalshi binary event markets. The current project is centered on New York daily
-high-temperature markets and is designed for personal research—not unattended
-live trading or large-scale production deployment.
+high-temperature markets.
 
-## Current scope
 
-Implemented functionality includes:
-
-- Kalshi public REST market, order-book, trade, and historical-data clients.
-- RSA authentication and an authenticated order-book WebSocket client.
-- Binary YES/NO order-book parsing, reconstruction, validation, and features.
-- Paginated market-universe loading and basic liquidity filters.
-- NWS forecast, NOAA observation, FRED, and BLS data clients.
-- A repeatable weather collector that archives raw responses and Parquet tables.
-- Weather contract parsing for threshold and range contracts, plus overrides.
-- Settlement-label generation and point-in-time weather/market dataset joins.
-- Dataset registry, coverage, validation, and collector-health commands.
-- Baseline fair-value metrics, logistic-regression training, and calibration reports.
-- A simplified event-driven taker backtest with fills, fees, positions, and settlement.
-- Research notebooks covering data collection through PnL diagnostics.
-
-Not yet implemented are live order placement/cancellation, account
-reconciliation, a realistic passive market-making simulator, depth-aware fills,
-and production risk controls. Backtest results should be treated as research
-outputs, not expected live performance.
 
 ## Data-use boundaries
 
